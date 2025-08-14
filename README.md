@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 💰 Fina AI — Smart Personal Finance Tracker
 
-## Getting Started
+Fina AI is a full-stack personal finance application that combines **expense tracking**, **income management**, and **Generative AI** for automated receipt scanning.  
+It helps you stay on top of your budget with powerful dashboards, filters, and automated alerts.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Track Expenses & Income**
+  - Add transactions with details like amount, category, date, and type.
+- **Dashboard Overview**
+  - See a summary of all your past transactions.
+  - Filter by date, category, or type.
+- **Add New Transactions**
+  - Manual entry form for quick logging.
+  - Support for recurring transactions.
+- **Receipt Scanning with AI**
+  - Upload a receipt image — AI scans and auto-fills the transaction form.
+- **Budget Alerts**
+  - Inngest sends you an email when you exceed your monthly budget.
+- **Monthly Reports**
+  - Automatic email reports summarizing your finances.
+- **Secure Authentication**
+  - Clerk for user sign-up/sign-in.
+- **Data Persistence**
+  - Supabase PostgreSQL backend for storing all transactions.
+- **Responsive UI**
+  - Built with Tailwind CSS for a clean, mobile-friendly interface.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🏗 Tech Stack
 
-## Learn More
+| Layer              | Technology |
+|--------------------|------------|
+| **Frontend**       | Next.js 14 (App Router) + Tailwind CSS |
+| **Backend**        | Next.js API Routes + Prisma ORM |
+| **AI Processing**  | Generative AI API (e.g., Google Gemini / OpenAI GPT) |
+| **Database**       | Supabase (PostgreSQL) |
+| **Auth**           | Clerk |
+| **Background Jobs**| Inngest (email alerts, monthly reports) |
+| **Deployment**     | Vercel |
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📸 How It Works
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. **Login or Sign Up**
+   - Secure authentication via Clerk.
+2. **Track Your Finances**
+   - Add income and expenses manually or scan a receipt for auto-fill.
+3. **AI Receipt Scanning**
+   - Extracts text from images and maps it to transaction fields.
+4. **View Your Dashboard**
+   - See charts, tables, and filters for all your transactions.
+5. **Get Email Alerts**
+   - Budget exceeded? You’ll get an immediate alert.
+   - Monthly reports are automatically sent.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## ⚡ Getting Started (Local Development)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
